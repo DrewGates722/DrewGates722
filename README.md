@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello world, I'm DrewGates722 🍕
 
-<!--
-**DrewGates722/DrewGates722** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher who enjoys astronomy and surfing
 
-Here are some ideas to get you started:
+> Greetings. Software engineer, Lua enjoyer. Enjoys sketching. Coding in Python & SQL. 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `SQL` · `Scala` · `JavaScript` · `Zig` · `Kotlin` · `Dart` · `Python & SQL`
+
+### Off-screen
+
+- Loves traveling
+- Weekends are for side projects and long walks
+
+### Who am I
+
+- 🌱 Learning English and Croatian
+- 🔭 Currently building a bot for personal use
